@@ -226,19 +226,6 @@ ServerEvents.recipes(event => {
         .transitionalItem('create:incomplete_track')
         .loops(2)
 
-    // Packager Connector Recipe 
-    // (REMOVE WHEN REPACKAGED UPDATES)
-    event.shaped('1x repackaged:packager_connector', [
-        ' I ',
-        'SCS',
-        ' I '
-    ], {
-        I: '#c:nuggets/iron',
-        S: '#c:plates/iron',
-        C: 'create:cardboard'
-    }
-    )
-
     // Ancient Sand Recipe (SAND THE SAND!)
     event.custom({
         "type": "create_dragons_plus:sanding",
