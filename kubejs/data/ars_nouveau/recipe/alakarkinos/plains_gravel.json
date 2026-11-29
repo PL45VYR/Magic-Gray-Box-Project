@@ -1,0 +1,6 @@
+{
+  "type": "ars_nouveau:alakarkinos_conversion",
+  "input": "minecraft:gravel",
+  "table": "betterarcheology:archeology/plains_gravel",
+  "weight": 25
+}

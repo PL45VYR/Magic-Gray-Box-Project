@@ -1,0 +1,6 @@
+{
+  "type": "ars_nouveau:alakarkinos_conversion",
+  "input": "yungscavebiomes:ancient_sand",
+  "table": "yungscavebiomes:archaeology/sand_snapper_loot",
+  "weight": 100
+}

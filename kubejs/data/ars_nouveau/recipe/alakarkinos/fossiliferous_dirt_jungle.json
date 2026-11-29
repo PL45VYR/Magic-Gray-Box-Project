@@ -1,0 +1,6 @@
+{
+  "type": "ars_nouveau:alakarkinos_conversion",
+  "input": "minecraft:dirt",
+  "table": "betterarcheology:archeology/fossiliferous_dirt_jungle",
+  "weight": 25
+}
