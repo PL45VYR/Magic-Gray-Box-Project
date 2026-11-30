@@ -1,0 +1,46 @@
+{
+  "enhancers": "forbidden_arcanus:elementarium",
+  "essences": {
+    "aureal": 2850,
+    "blood": 12500,
+    "souls": 40
+  },
+  "forge_tier": 2,
+  "inputs": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "reliquary:infernal_claws"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "reliquary:salamander_eye"
+      }
+    },
+    {
+      "amount": 3,
+      "ingredient": {
+        "item": "hazennstuff:dreadsteel_ingot"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "reliquary:infernal_tear"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "minecraft:blaze_rod"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "reliquary:pyromancer_staff"
+    }
+  }
+}

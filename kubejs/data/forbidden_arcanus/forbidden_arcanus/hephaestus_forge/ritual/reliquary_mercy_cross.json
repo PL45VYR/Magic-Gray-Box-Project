@@ -1,0 +1,47 @@
+{
+  "enhancers": "forbidden_arcanus:divine_pact",
+  "essences": {
+    "aureal": 2500,
+    "blood": 15000,
+    "experience": 1250,
+    "souls": 40
+  },
+  "forge_tier": 2,
+  "inputs": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "reliquary:withered_rib"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "reliquary:rib_bone"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "eidolon_repraised:zombie_heart"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "eidolon_repraised:holy_symbol"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "reliquary:mercy_cross"
+    }
+  }
+}

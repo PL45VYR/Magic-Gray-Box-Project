@@ -1,0 +1,52 @@
+{
+  "enhancers": "forbidden_arcanus:maledictus_pact",
+  "essences": {
+    "aureal": 8000,
+    "blood": 25000,
+    "experience": 4560,
+    "souls": 300
+  },
+  "forge_tier": 4,
+  "inputs": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "type": "neoforge:components",
+        "items": "apotheosis:gem",
+        "components": {
+          "apotheosis:gem": "irons_apothic:external/umbral_obsidian",
+          "apotheosis:purity": "perfect"
+        }
+      }
+    },
+    {
+      "amount": 3,
+      "ingredient": {
+        "item": "reliquary:crimson_cloth"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "discerning_the_eldritch:corrupted_cloth"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "eidolon_repraised:raven_cloak"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "reliquary:twilight_cloak"
+    }
+  }
+}

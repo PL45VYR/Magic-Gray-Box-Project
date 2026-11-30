@@ -1,0 +1,53 @@
+{
+  "enhancers": "forbidden_arcanus:maledictus_pact",
+  "essences": {
+    "aureal": 3500,
+    "blood": 27500,
+    "experience": 2000,
+    "souls": 100
+  },
+  "forge_tier": 3,
+  "inputs": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "reliquary:bat_wing"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "reliquary:nebulous_heart"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "reliquary:infernal_claw"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "eidolon_repraised:crimson_essence"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "reliquary:withered_rib"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "minecraft:fishing_rod"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "reliquary:rod_of_lyssa"
+    }
+  }
+}

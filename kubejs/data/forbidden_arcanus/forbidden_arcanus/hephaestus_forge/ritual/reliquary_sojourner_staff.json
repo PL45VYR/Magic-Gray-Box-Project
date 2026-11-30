@@ -1,0 +1,50 @@
+{
+  "essences": {
+    "aureal": 2600,
+    "blood": 4300,
+    "souls": 20
+  },
+  "forge_tier": 2,
+  "inputs": [
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "reliquary:molten_core"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "reliquary:void_tear"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "malum:hallowed_gold_ingot"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "type": "neoforge:components",
+        "items": "apotheosis:gem",
+        "components": {
+          "apotheosis:gem": "apotheosis:core/solar",
+          "apotheosis:purity": "normal"
+        }
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "minecraft:blaze_rod"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "reliquary:sojourner_staff"
+    }
+  }
+}

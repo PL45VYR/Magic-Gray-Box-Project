@@ -1,0 +1,34 @@
+{
+  "enhancers": "forbidden_arcanus:divine_pact",
+  "essences": {
+    "aureal": 5000,
+    "blood": 4000,
+    "souls": 100
+  },
+  "forge_tier": 3,
+  "inputs": [
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "reliquary:fertile_essence"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "minecraft:nether_star"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "minecraft:rose_bush"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "reliquary:witherless_rose"
+    }
+  }
+}

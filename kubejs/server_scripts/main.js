@@ -161,6 +161,8 @@ ServerEvents.recipes(event => {
     // Wayward Compass Tweak
     event.replaceInput({ output: 'irons_spellbooks:wayward_compass' }, 'minecraft:soul_lantern', 'quark:soul_bead')
 
+    // Ice Magus Rod Tweak
+    event.replaceInput({output: "reliquary:ice_magus_rod"}, 'minecraft:iron_ingot', 'irons_spellbooks:frosted_helve')
 
     // Ender Pearl Overhauls
 

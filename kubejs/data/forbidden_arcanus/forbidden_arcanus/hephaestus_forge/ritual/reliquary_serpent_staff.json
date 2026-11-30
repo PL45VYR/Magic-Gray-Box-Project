@@ -1,0 +1,45 @@
+{
+  "essences": {
+    "aureal": 800,
+    "blood": 4000,
+    "souls": 8
+  },
+  "forge_tier": 1,
+  "inputs": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "reliquary:kraken_shell_fragment"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "endermanoverhaul:summoner_pearl"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "reliquary:chelicerae"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "hazennstuff:overgrown_bone"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "minecraft:stick"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "reliquary:serpent_staff"
+    }
+  }
+}

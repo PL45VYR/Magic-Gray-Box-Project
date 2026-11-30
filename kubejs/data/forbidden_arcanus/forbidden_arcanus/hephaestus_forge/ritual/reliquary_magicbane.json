@@ -1,0 +1,58 @@
+{
+  "enhancers": "forbidden_arcanus:divine_pact",
+  "essences": {
+    "aureal": 10000,
+    "blood": 45000,
+    "experience": 3000,
+    "souls": 400
+  },
+  "forge_tier": 4,
+  "inputs": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "type": "neoforge:components",
+        "items": "apotheosis:gem",
+        "components": {
+          "apotheosis:gem": "fallen_gems_affixes:ragnarok",
+          "apotheosis:purity": "perfect"
+        }
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "irons_spellbooks:pyrium_ingot"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "hazennstuff:deus_essence"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "hazennstuff:hallowed_ingot"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "reliquary:nebulous_heart"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "irons_spellbooks:weapon_parts"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "reliquary:magicbane"
+    }
+  }
+}
