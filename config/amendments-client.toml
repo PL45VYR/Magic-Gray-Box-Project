@@ -58,8 +58,6 @@
 	lantern_item_holding = true
 	#Makes lantern holding animation have the arm angled more upwards. Looks better if you have dynamic lights on
 	lantern_item_holding_up = false
-	#Shades swinging wall lanterns like an item instead of like a block. Makes them look the same on every wall, but loses ambient occlusion
-	entity_shading = true
 
 	[lantern.swing_physics]
 		min_angle = 0.7999999523162842
