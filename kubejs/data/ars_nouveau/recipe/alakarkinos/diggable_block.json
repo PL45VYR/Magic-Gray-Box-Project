@@ -1,6 +1,0 @@
-{
-  "type": "ars_nouveau:alakarkinos_conversion",
-  "input": "minecraft:dirt",
-  "table": "betterarcheology:diggable_block",
-  "weight": 50
-}
