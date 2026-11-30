@@ -372,6 +372,11 @@ LootJS.modifiers(event => {
 
     // Forbidden Arcanus
     event.addTableModifier(/.*chests\/.*/).removeLoot(/forbidden_arcanus.*/)
+
+    // Reliquified Artifacts
+    event.addTableModifier(/.*/).removeLoot(/relics.*/)
+    event.addTableModifier(/.*/).removeLoot(/artifacts.*/)
+
 })
 
 LootJS.lootTables(event => {
