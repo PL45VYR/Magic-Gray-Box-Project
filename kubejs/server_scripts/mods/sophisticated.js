@@ -73,7 +73,8 @@ ServerEvents.recipes(event => {
         '_barrel_3',
         '_barrel_4',
         'chest',
-        'shulker_box'
+        'shulker_box',
+        'tank'
     ]
 
     // Barrel and Chest Recipes
