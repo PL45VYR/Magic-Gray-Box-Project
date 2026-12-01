@@ -12,8 +12,8 @@ ServerEvents.recipes(event => {
     event.replaceInput({ output: 'occultism:research_fragment_dust' }, 'minecraft:experience_bottle', 'forbidden_arcanus:xpetrified_orb')
 
     // Fragile Soul Gem Recipe Tweaks
-    event.replaceInput({output: 'occultism:fragile_soul_gem'}, 'minecraft:iron_ingot', 'eidolon_repraised:arcane_gold_ingot')
-    event.replaceInput({output: 'occultism:fragile_soul_gem'}, 'minecraft:egg', 'forbidden_arcanus:quantum_core')
+    event.replaceInput({ output: 'occultism:fragile_soul_gem' }, 'minecraft:iron_ingot', 'eidolon_repraised:arcane_gold_ingot')
+    event.replaceInput({ output: 'occultism:fragile_soul_gem' }, 'minecraft:egg', 'forbidden_arcanus:quantum_core')
 
     // Eidolon Plants Recipes
     event.recipes.occultism.spirit_trade(
@@ -63,6 +63,28 @@ ServerEvents.recipes(event => {
         'occultism:craft_djinni'
     ).dummy('kubejs:dummy_craft_frontier')
         .entityToSacrifice(EntityToSacrifice.of('friendsandfoes:glares', 'Glare'))
+
+    // Sunlit Ascent Recipe
+    event.recipes.occultism.ritual(
+        Item.of('gateways:gate_pearl[gateways:gateway="apotheosis:tiered/ascent"]'),
+        [
+            "reliquary:eye_of_the_storm",
+            "reliquary:eye_of_the_storm",
+            "reliquary:eye_of_the_storm",
+            "reliquary:eye_of_the_storm",
+            "reliquary:bat_wing",
+            "reliquary:bat_wing",
+            "hazennstuff:permafrost_fragment",
+            "hazennstuff:permafrost_fragment",
+            "reliquary:frozen_core",
+            "reliquary:frozen_core",
+            "hazennstuff:elder_guardian_spine",
+            "hazennstuff:elder_guardian_spine"
+        ],
+        'endermanoverhaul:summoner_pearl',
+        'occultism:craft_afrit'
+    ).dummy('kubejs:dummy_craft_ascent')
+        .entityToSacrifice(EntityToSacrifice.of('c:goats', 'Goats'))
 
     // Gray Paste Recipe Tweak
     event.replaceInput({ output: 'occultism:gray_paste' }, 'minecraft:phantom_membrane', 'actuallyadditions:empowered_enori_crystal')
@@ -120,7 +142,7 @@ ServerEvents.recipes(event => {
         'minecraft:ender_eye',
         'occultism:possess_unbound_afrit'
     ).dummy('kubejs:dummy_possess_monstrous_eye')
-        .entityToSacrifice(EntityToSacrifice.of("c:iron_golems", "Iron Golem"))
+        .entityToSacrifice(EntityToSacrifice.of("c:golems/iron", "Iron Golems"))
 
     // Mech Eye
     event.recipes.occultism.ritual(
@@ -138,7 +160,7 @@ ServerEvents.recipes(event => {
         'minecraft:ender_eye',
         'occultism:contact_wild_spirit'
     ).dummy('kubejs:dummy_misc_mech_eye')
-        .entityToSacrifice(EntityToSacrifice.of("immersiveengineering:automaton_wolves", "Automaton Wolf"))
+        .entityToSacrifice(EntityToSacrifice.of("c:golems/copper", "Copper Golems"))
 
     // Flame Eye
     event.recipes.occultism.ritual(
@@ -174,7 +196,7 @@ ServerEvents.recipes(event => {
         'minecraft:ender_eye',
         'occultism:contact_wild_spirit'
     ).dummy('kubejs:dummy_misc_cursed_eye')
-    .entityToSacrifice(EntityToSacrifice.of("eidolon_repraised:giant_skeletons", "Giant Skeleton"))
+        .entityToSacrifice(EntityToSacrifice.of("c:giant_skeletons", "Giant Skeleton"))
 
     // Extra Miners Ores
     event.recipes.occultism.miner(

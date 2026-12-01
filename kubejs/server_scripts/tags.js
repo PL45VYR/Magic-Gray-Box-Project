@@ -114,4 +114,14 @@ ServerEvents.tags('item', event => {
 ServerEvents.tags('entity_type', event => {
     // Custom Entity Tag: Glare
     event.add('friendsandfoes:glares', 'friendsandfoes:glare')
+
+    // Custom Entity Tag: Wildfire
+    event.add('friendsandfoes:wildfires', 'friendsandfoes:wildfire')
+
+    // Custom Entity Tag: Copper Golem
+    event.add('c:golems/copper', 'friendsandfoes:copper_golem')
+
+    // Custom Entity Tag: Giant Skeleton
+    event.add('eidolon_repraised:giant_skeletons', 'eidolon_repraised:giant_skeleton')
+
 })
