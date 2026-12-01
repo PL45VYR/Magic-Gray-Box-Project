@@ -47,9 +47,6 @@ ServerEvents.recipes(event => {
     //event.remove({ output: "justdirethings:gooblock_tier3" })
     //event.remove({ output: "justdirethings:gooblock_tier4" })
 
-    // Explorer Compass
-    event.remove({ output: "explorerscompass:explorerscompass" })
-
     // Ender Storage
     event.remove({ mod: "enderstorage" })
 
