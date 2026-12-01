@@ -629,6 +629,7 @@
 		""
 		"You can channel this blight into creating Soulwood, a blighted version of Runewood that has its own set of totem rites."
 	]
+	quest.6335E0AC7A44A6FF.quest_desc: ["Centrifuges are capable of producing plastic in a far cheaper way! Using Biopolymers and water, you can spin them up into thick plastic sheets."]
 	quest.63464A4BE7A5B369.quest_desc: ["Pulverizers are another crusher-like block. This is the first machine you can acquire that can create a solid Biomass!"]
 	quest.658FE15E322D56FF.quest_desc: ["Extractors are fantastic tools for generating materials infinitely. While great for building materials like Stone or Shale, you can also automate large quantities of Crimsite or Ochrum to extract infinite Iron and Gold respectively."]
 	quest.65DB37034A4934D1.quest_desc: [

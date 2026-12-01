@@ -308,7 +308,7 @@
 		{
 			dependencies: [
 				"1E36F72416547272"
-				"53875FE745678203"
+				"6335E0AC7A44A6FF"
 			]
 			icon: {
 				id: "oritech:laser_arm_block"
@@ -581,6 +581,17 @@
 			}]
 			x: 1.5d
 			y: 4.5d
+		}
+		{
+			dependencies: ["53875FE745678203"]
+			id: "6335E0AC7A44A6FF"
+			tasks: [{
+				id: "0A41EC427837A35B"
+				item: { count: 1, id: "oritech:plastic_sheet" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
 		}
 	]
 }

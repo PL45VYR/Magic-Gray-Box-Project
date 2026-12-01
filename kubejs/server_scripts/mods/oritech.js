@@ -11,6 +11,18 @@ ServerEvents.recipes(event => {
         ['oritech:duratium_ingot', 'enderio:pulsating_alloy_ingot', 'enderio:pulsating_alloy_ingot']
     ).time(80)
 
+    // Deorum Ingot Recipe (Final Buff)
+    event.recipes.oritech.foundry(
+        'forbidden_arcanus:deorum_ingot',
+        ['eidolon_repraised:arcane_gold_ingot', 'forbidden_arcanus:mundabitur_dust']
+    )
+
+    // Dark Steel Ingot Recipe (Later Buff)
+    event.recipes.oritech.foundry(
+        'enderio:dark_steel_ingot',
+        ['#c:ingots/iron', '#c:dusts/hop_graphite']
+    )
+
     // Fluid Pipe Recipe
     event.custom({
         "type": "extendedcrafting:shaped_flux_crafter",
