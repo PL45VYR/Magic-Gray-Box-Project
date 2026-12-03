@@ -29,6 +29,23 @@ ServerEvents.recipes(event => {
     event.recipes.create.crushing(['2x apotheosis:timeworn_fabric', CreateItem.of('apotheosis:timeworn_fabric', 0.25)], 'apotheosis:luminous_crystal_shard')
     event.recipes.create.crushing(['2x apotheosis:mysterious_scrap_metal', CreateItem.of('apotheosis:mysterious_scrap_metal', 0.25)], 'apotheosis:timeworn_fabric')
 
+    // Spawner Rune Recipe Changes
+    event.replaceInput({output: 'apotheosis:frontier_spawner_upgrade_rune'}, 'minecraft:flint', 'forbidden_arcanus:rune')
+    event.replaceInput({output: 'apotheosis:ascent_spawner_upgrade_rune'}, '#c:gems/quartz', '#c:gems/black_quartz')
+    event.replaceInput({output: 'apotheosis:summit_spawner_upgrade_rune'}, 'minecraft:phantom_membrane', 'malum:wind_nucleus')
+    event.replaceInput({output: 'apotheosis:pinnacle_spawner_upgrade_rune'}, 'minecraft:nether_star', 'forbidden_arcanus:dark_nether_star')
+    event.replaceInput({output: 'apotheosis:spawn_range_spawner_rune'}, 'minecraft:piston', 'actuallyadditions:enori_crystal')
+    event.replaceInput({output: 'apotheosis:redstone_control_spawner_rune'}, 'minecraft:comparator', 'create_connected:control_chip')
+    event.replaceInput({output: 'apotheosis:ignore_light_spawner_rune'}, 'minecraft:soul_lantern', 'hazennstuff:nightmare_fuel')
+    event.replaceInput({output: 'apotheosis:initial_health_spawner_rune'}, 'minecraft:pointed_dripstone', 'eidolon_repraised:frail_incense')
+    event.replaceInput({output: 'apotheosis:burning_spawner_rune'}, 'minecraft:campfire', 'mynethersdelight:blazier')
+    event.replaceInput({output: 'apotheosis:ignore_conditions_spawner_rune'}, 'minecraft:conduit', 'oritech:super_ai_chip')
+    event.replaceInput({output: 'apotheosis:ignore_conditions_spawner_rune'}, '#c:ender_pearls', 'forbidden_arcanus:corrupti_dust')
+    event.replaceInput({output: 'apotheosis:ignore_players_spawner_rune'}, 'minecraft:nether_star', 'enderio:pulsating_crystal')
+    event.replaceInput({output: 'apotheosis:ignore_players_spawner_rune'}, 'minecraft:phantom_membrane', 'eidolon_repraised:tether_incense')
+    event.replaceInput({output: 'apotheosis:ignore_players_spawner_rune'}, 'minecraft:ender_eye', 'endermanoverhaul:soul_pearl')
+    event.replaceInput({output: 'apotheosis:echoing_spawner_rune'}, 'minecraft:echo_shard', 'occultism:echo_dust')
+
     // Shelf Recipes
 
     // Blazing Hellshelf
