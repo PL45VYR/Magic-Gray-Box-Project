@@ -771,7 +771,7 @@ ServerEvents.recipes(event => {
                 "item": "endermanoverhaul:bubble_pearl"
             },
             "B": {
-                "tag": "#c:ingots/silver"
+                "tag": "c:ingots/silver"
             },
             "C": {
                 "item": "sophisticatedbackpacks:upgrade_base"

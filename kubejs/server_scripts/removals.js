@@ -25,6 +25,7 @@ RecipeViewerEvents.removeEntriesCompletely("item", event => {
     event.remove(/sophisticated.*copper.*/)
     event.remove('sophisticatedstorage:stack_upgrade_tier_1_plus')
     event.remove('sophisticatedbackpacks:stack_upgrade_starter_tier')
+    event.remove(/sophisticated.*conversion/)
     event.remove(/.*omega_tier/)
     event.remove(/.*survival_infinity_upgrade/)
     event.remove(/igleelib.*/)
