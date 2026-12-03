@@ -26,10 +26,13 @@ shaderpacks
 /xaero
 XaeroWaypoints*
 .curseclient
+/.cache/connector
 command_history.txt
 emi.json
 foolproof.json
 hs_err_pid27760.log
+/justzoom_instance_data
+/libraries-integratedscripting
 malum_extra.json
 minecraftinstance.json
 observable_announce
