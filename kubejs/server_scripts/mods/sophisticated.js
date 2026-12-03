@@ -759,6 +759,29 @@ ServerEvents.recipes(event => {
         }
     )
 
+    // Mob Catcher Upgrade
+    event.recipes.extendedcrafting.shaped_table('sophisticatedbackpacks:mob_catcher_upgrade',
+        [
+            " A ",
+            "BCB",
+            "D D"
+        ],
+        {
+            "A": {
+                "item": "endermanoverhaul:bubble_pearl"
+            },
+            "B": {
+                "tag": "#c:ingots/silver"
+            },
+            "C": {
+                "item": "sophisticatedbackpacks:upgrade_base"
+            },
+            "D": {
+                "item": "apothic_enchanting:ender_lead"
+            }
+        }
+    )
+
     let basic_upgrades = [
         'sophisticatedstorage:pickup_upgrade',
         'sophisticatedstorage:filter_upgrade',
@@ -936,6 +959,34 @@ ServerEvents.recipes(event => {
             },
             "D": {
                 "item": "immersiveengineering:toolupgrade_powerpack_magnet"
+            }
+        }
+    )
+
+    // Advanced Mob Catcher Upgrade
+    event.recipes.extendedcrafting.shaped_table('sophisticatedbackpacks:advanced_magnet_upgrade',
+        [
+            " AAA ",
+            " BCB ",
+            "BCDCB",
+            "EEEEE",
+            "EEEEE"
+        ],
+        {
+            "A": {
+                "item": "actuallyadditions:diamatine_crystal"
+            },
+            "B": {
+                "item": "forbidden_arcanus:deorum_ingot"
+            },
+            "C": {
+                "item": "endermanoverhaul:soul_pearl"
+            },
+            "D": {
+                "item": "sophisticatedbackpacks:mob_catcher_upgrade"
+            },
+            "E": {
+                "item": "actuallyadditions:restonia_crystal"
             }
         }
     )
