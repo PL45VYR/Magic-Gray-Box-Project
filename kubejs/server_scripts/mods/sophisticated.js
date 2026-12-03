@@ -964,7 +964,7 @@ ServerEvents.recipes(event => {
     )
 
     // Advanced Mob Catcher Upgrade
-    event.recipes.extendedcrafting.shaped_table('sophisticatedbackpacks:advanced_magnet_upgrade',
+    event.recipes.extendedcrafting.shaped_table('sophisticatedbackpacks:advanced_mob_catcher_upgrade',
         [
             " AAA ",
             " BCB ",
