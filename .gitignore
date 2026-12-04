@@ -12,8 +12,8 @@ dynamic-resource-pack-cache
 ESM
 essential
 icon-exports-x32
-justzoom_instance_data
-libraries-integratedscripting
+/justzoom_instance_data
+/libraries-integratedscripting
 local
 /logs
 moddata
