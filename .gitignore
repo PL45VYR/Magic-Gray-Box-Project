@@ -2,6 +2,7 @@
 .mixin.out
 .probe
 .vscode
+.cache/connector
 crash-reports
 /data
 debug
@@ -11,6 +12,8 @@ dynamic-resource-pack-cache
 ESM
 essential
 icon-exports-x32
+justzoom_instance_data
+libraries-integratedscripting
 local
 /logs
 moddata
@@ -26,13 +29,10 @@ shaderpacks
 /xaero
 XaeroWaypoints*
 .curseclient
-.cache/connector
 command_history.txt
 emi.json
 foolproof.json
 hs_err_pid27760.log
-justzoom_instance_data
-libraries-integratedscripting
 malum_extra.json
 minecraftinstance.json
 observable_announce
