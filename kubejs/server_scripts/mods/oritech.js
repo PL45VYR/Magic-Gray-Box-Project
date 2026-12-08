@@ -23,6 +23,12 @@ ServerEvents.recipes(event => {
         ['#c:ingots/iron', '#c:dusts/hop_graphite']
     )
 
+    // Crystaltine Ingot Recipe (Final Buff)
+    event.recipes.oritech.foundry(
+        'extendedcrafting:crystaltine_ingot',
+        ['#c:ingots/platinum', '#c:dusts/arcane_crystal']
+    )
+
     // Fluid Pipe Recipe
     event.custom({
         "type": "extendedcrafting:shaped_flux_crafter",
