@@ -67,6 +67,9 @@ ServerEvents.tags('item', event => {
         event.add('ars_nouveau:ritual_trade_blacklist', ritual)
     })
 
+    // Armory Cabinet Tags
+    event.add('functionalstorage:armory_cabinet_insertable', 'quark:ancient_tome')
+
     // Custom Tag: Scrap Dusts
     let scrap_dusts = ['aluminum', 'iron', 'lead', 'silver', 'tin']
     scrap_dusts.forEach(dust => {
