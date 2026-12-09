@@ -27,7 +27,7 @@ ServerEvents.recipes(event => {
     event.recipes.oritech.foundry(
         'extendedcrafting:crystaltine_ingot',
         ['#c:ingots/platinum', '#c:dusts/arcane_crystal']
-    )
+    ).time(80)
 
     // Fluid Pipe Recipe
     event.custom({
