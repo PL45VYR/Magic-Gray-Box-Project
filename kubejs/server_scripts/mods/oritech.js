@@ -138,6 +138,18 @@ ServerEvents.recipes(event => {
     // Processing Unit Tweak
     event.replaceInput({output: 'oritech:processing_unit'}, '#c:plastics', 'immersiveengineering:circuit_board')
 
+    // Flux Star Recipe Buff
+    event.recipes.oritech.atomic_forge(
+        'extendedcrafting:flux_star',
+        ['minecraft:nether_star', '#c:ingots/electrum', '#c:ingots/electrum']
+    ).time(200)
+
+    // Enhanced Redstone Ingot Recipe Buff (Bulk)
+    event.recipes.oritech.atomic_forge(
+        '2x extendedcrafting:enhanced_redstone_ingot_block',
+        ['extendedcrafting:flux_star', '#c:storage_blocks/redstone_alloy', '#c:storage_blocks/redstone_alloy']
+    ).time(300)
+
     // Pulverizer Recipe
     event.custom({
         "type": "extendedcrafting:shaped_table",

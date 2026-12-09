@@ -147,6 +147,16 @@ ServerEvents.recipes(event => {
         )
     }
 
+    // Recipe: Water Separation | Dirty Dust to Dust
+    const watersepDirtyDust = (material) => {
+        event.recipes.oritech.centrifuge_fluid(
+            unifyItem(`c:dusts/${material}`),
+            [],
+            unifyItem(`c:dirty_dusts/${material}`),
+            FluidInput.of('minecraft:water', 250)
+        ).time(120)
+    }
+
     // Recipe: Enrichment | Dirty Dust to Dust
     const enrichingDirtyDust = () => { }
 
@@ -296,6 +306,7 @@ ServerEvents.recipes(event => {
         meltingDust(material, 'heated')
         millingSmallClump(material)
         splashingDirtyDust(material)
+        watersepDirtyDust(material)
         meltingDirtyDust(material, 'heated')
         millingClump(material)
         crushingClump(material)
