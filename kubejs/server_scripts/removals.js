@@ -213,6 +213,7 @@ ServerEvents.recipes(event => {
 
     // Mekanism
     event.remove({ id: /.*alloying\/compat\/enderio.*/ })
+    event.remove({ id: /.*alloy\/compat\/mekanism.*/, not: { id: /.*bronze/ } })
     event.remove({ id: /evolvedmekanism:solidifying\/.*to_dust/ })
 
     // Miscellaneous
@@ -320,22 +321,22 @@ ServerEvents.recipes(event => {
     event.remove({ output: "railcraft:bushing_gear" })
 
     // Reliquary Reincarnations
-    event.remove({ output: 'reliquary:alkahestry_tome'})
-    event.remove({ output: 'reliquary:ender_staff'})
-    event.remove({ output: 'reliquary:glacial_staff'})
-    event.remove({ output: 'reliquary:harvest_rod'})
-    event.remove({ output: 'reliquary:hero_medallion'})
-    event.remove({ output: 'reliquary:infernal_chalice'})
-    event.remove({ output: 'reliquary:magicbane'})
-    event.remove({ output: 'reliquary:mercy_cross'})
-    event.remove({ output: 'reliquary:lantern_of_paranoia'})
-    event.remove({ output: 'reliquary:pyromancer_staff'})
-    event.remove({ output: 'reliquary:rending_gale'})
-    event.remove({ output: 'reliquary:rod_of_lyssa'})
-    event.remove({ output: 'reliquary:serpent_staff'})
-    event.remove({ output: 'reliquary:sojourner_staff'})
-    event.remove({ output: 'reliquary:twilight_cloak'})
-    event.remove({ output: 'reliquary:witherless_rose'})
+    event.remove({ output: 'reliquary:alkahestry_tome' })
+    event.remove({ output: 'reliquary:ender_staff' })
+    event.remove({ output: 'reliquary:glacial_staff' })
+    event.remove({ output: 'reliquary:harvest_rod' })
+    event.remove({ output: 'reliquary:hero_medallion' })
+    event.remove({ output: 'reliquary:infernal_chalice' })
+    event.remove({ output: 'reliquary:magicbane' })
+    event.remove({ output: 'reliquary:mercy_cross' })
+    event.remove({ output: 'reliquary:lantern_of_paranoia' })
+    event.remove({ output: 'reliquary:pyromancer_staff' })
+    event.remove({ output: 'reliquary:rending_gale' })
+    event.remove({ output: 'reliquary:rod_of_lyssa' })
+    event.remove({ output: 'reliquary:serpent_staff' })
+    event.remove({ output: 'reliquary:sojourner_staff' })
+    event.remove({ output: 'reliquary:twilight_cloak' })
+    event.remove({ output: 'reliquary:witherless_rose' })
 
     // Theurgy
     event.remove({ output: "theurgy:pyromantic_brazier" })
