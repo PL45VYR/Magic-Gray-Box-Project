@@ -12,6 +12,11 @@ ServerEvents.recipes(event => {
         event.recipes.oritech.foundry(output, input)
     }
 
+    // Steel Ingot
+    imbalanced_alloying(unifyItem('c:ingots/steel'), ['#c:ingots/iron', '#c:dusts/coal_coke'], 3200)
+    imbalanced_alloying(unifyItem('c:ingots/steel'), ['#c:ingots/iron', '#c:dusts/coal_petcoke'], 3200)
+    // Electrum Ingot
+    alloying(unifyItem('c:ingots/electrum'), ['#c:ingots/gold', '#c:ingots/silver'], 3200)
     // Redstone Ingot
     imbalanced_alloying('extendedcrafting:redstone_ingot', ['#c:ingots/iron', 'actuallyadditions:restonia_crystal'], 3200)
     // Conductive Alloy
