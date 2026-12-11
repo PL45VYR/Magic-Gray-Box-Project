@@ -46,6 +46,21 @@ ServerEvents.recipes(event => {
         'occultism:trader_otherworld_saplings'
     )
 
+    // Soul Shard Crystallizer Recipe (what are we doing..?)
+    event.custom({
+        "type": "occultism:crystallize",
+        "ignore_crystallize_multiplier": true,
+        "ingredient": {
+            "item": "forbidden_arcanus:soul"
+        },
+        "min_tier": 3,
+        "result": {
+            "type": "occultism:item",
+            "count": 1,
+            "id": "eidolon_repraised:soul_shard"
+        }
+    })
+
     // First Frontier Recipe
     event.recipes.occultism.ritual(
         Item.of('gateways:gate_pearl[gateways:gateway="apotheosis:tiered/frontier"]'),
