@@ -271,6 +271,20 @@ ServerEvents.recipes(event => {
         '#occultism:miners/ores'
     )
     event.recipes.occultism.miner(
+        WeightedRecipeResult.of('malum:deepslate_soulstone_ore',
+            1,
+            560
+        ),
+        '#occultism:miners/deeps'
+    )
+    event.recipes.occultism.miner(
+        WeightedRecipeResult.of('malum:brilliant_deepslate',
+            1,
+            322
+        ),
+        '#occultism:miners/deeps'
+    )
+    event.recipes.occultism.miner(
         WeightedRecipeResult.of('railcraft:firestone_ore',
             1,
             171
