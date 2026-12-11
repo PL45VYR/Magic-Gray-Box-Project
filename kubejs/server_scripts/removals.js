@@ -228,16 +228,19 @@ ServerEvents.recipes(event => {
     event.remove({ mod: "hostilenetworks", not: { output: /.*fab_directive/ }, not: [{ input: /.*_prediction/ }, { output: /.*learn.*/ }, { output: /.*blank.*/ }] })
 
     // Occultism
-    //event.remove({ output: /occultism.*impure/ })
+    event.remove({ output: /occultism.*impure/ })
     event.remove({ output: "occultism:iesnium_ingot", type: "minecraft:smelting" })
     event.remove({ output: "occultism:iesnium_ingot", type: "minecraft:blasting" })
     event.remove({ id: /engineeredcompatibility:arcfurnace\/occultism.*/ })
+    event.remove({ id: /.*miner\/ores\/uraninite.*/ })
 
     // Oritech
     event.remove({ id: /oritech:crafting\/alloy\/.*/ })
     event.remove({ id: /oritech:primitive_compat\/.*/ })
     event.remove({ id: "oritech:mixing/compat/create/biosteel" })
     event.remove({ id: "oritech:mixing/compat/create/steel" })
+    event.remove({ id: /oritech.*alloy.*electrum/ })
+    event.remove({ id: /oritech.*compat.*electrum/ })
     event.remove({ input: "oritech:raw_silicon" })
     event.remove({ id: "oritech:centrifuge/carbon" })
     event.remove({ id: /.*alloy\/compat\/enderio.*/ })
