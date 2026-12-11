@@ -135,8 +135,23 @@ ServerEvents.recipes(event => {
         }
     })
 
+    // Sheetmetal Recipes (Later Buff)
+    let sheetmetal_materials = ['copper', 'aluminum', 'lead', 'silver', 'nickel', 'uranium', 'constantan', 'electrum', 'steel', 'iron', 'gold']
+    sheetmetal_materials.forEach(sheetmetal => {
+        event.recipes.oritech.assembler(
+            `8x immersiveengineering:sheetmetal_${sheetmetal}`,
+            [
+                `#c:plates/${sheetmetal}`,
+                `#c:plates/${sheetmetal}`,
+                `#c:plates/${sheetmetal}`,
+                `#c:plates/${sheetmetal}`
+            ]
+        ).time(60)
+    })
+
+
     // Processing Unit Tweak
-    event.replaceInput({output: 'oritech:processing_unit'}, '#c:plastics', 'immersiveengineering:circuit_board')
+    event.replaceInput({ output: 'oritech:processing_unit' }, '#c:plastics', 'immersiveengineering:circuit_board')
 
     // Flux Star Recipe Buff
     event.recipes.oritech.atomic_forge(
