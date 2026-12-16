@@ -16,7 +16,7 @@ batteryLightningSpawn = 100000
 # Default: 1000
 # Range: > 1
 bottleCapacity = 1000
-#Defines how much energy a battery charger can buffer when there is no energy storage behind it
+#Defines how much energy a battery charger can buffer. The buffer takes energy pushed into the charger and is used after the energy storage behind it
 # Default: 500000
 # Range: > 1
 batteryChargerBuffer = 500000

@@ -1,0 +1,8 @@
+#Enables fluid logistics: Fluid Packager, Fluid Gauge, bottles and the fluid tabs of Stock Keepers and Redstone Requesters
+#When disabled, its items are hidden and cannot be crafted. They are still registered, so worlds that use them keep them
+#REQUIRES RESTART!
+fluidModule = true
+#Enables energy logistics: Battery Charger, Energy Gauge, batteries and the energy tabs of Stock Keepers and Redstone Requesters
+#When disabled, its items are hidden and cannot be crafted. They are still registered, so worlds that use them keep them
+#REQUIRES RESTART!
+energyModule = true

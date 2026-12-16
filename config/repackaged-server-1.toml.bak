@@ -7,3 +7,16 @@ boxOrderFix = true
 # Default: 500000
 # Range: > 1
 maxBatteryEnergy = 500000
+#Defines at what amount of energy a battery will spawn a lightning when opened directly by a player
+# Default: 100000
+# Range: > 1
+batteryLightningSpawn = 100000
+#Defines how much fluid a bottle can contain
+#REQUIRES RESTART!
+# Default: 1000
+# Range: > 1
+bottleCapacity = 1000
+#Defines how much energy a battery charger can buffer when there is no energy storage behind it
+# Default: 500000
+# Range: > 1
+batteryChargerBuffer = 500000

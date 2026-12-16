@@ -208,5 +208,6 @@
   ],
   "disabledEntities": [],
   "logMoreStatistics": false,
-  "showInGameNames": true
+  "showInGameNames": true,
+  "disableTooltipScrolling": false
 }

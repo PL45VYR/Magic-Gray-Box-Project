@@ -341,18 +341,11 @@
 				id: "oritech:atomic_forge_block"
 			}
 			id: "41A0CC0ACFEBF56C"
-			tasks: [
-				{
-					id: "5652D36F9D96B6B0"
-					item: { count: 1, id: "oritech:atomic_forge_block" }
-					type: "item"
-				}
-				{
-					id: "022CEBE6470358F6"
-					item: { count: 1, id: "oritech:advanced_computing_engine" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "5652D36F9D96B6B0"
+				item: { count: 1, id: "oritech:atomic_forge_block" }
+				type: "item"
+			}]
 			x: 3.0d
 			y: 3.0d
 		}
